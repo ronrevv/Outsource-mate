@@ -1,0 +1,169 @@
+Build a production-ready, modern, aesthetic corporate website for a company called “QOutsource Mate Global Pvt Ltd”.
+
+The company provides outsourcing services including accounting, bookkeeping, taxation, payroll management, and financial process automation for global businesses.
+
+The website should look premium and modern similar to Stripe, Deel, or Notion websites. It should be minimal, professional, responsive, SEO optimized, and ready for deployment.
+
+Tech stack:
+- Next.js 14
+- Tailwind CSS
+- TypeScript
+- Framer Motion animations
+- Fully responsive (mobile-first)
+- Optimized for Vercel deployment
+
+Design style:
+Clean corporate UI, soft gradients, modern card layouts, subtle animations, smooth scroll effects, and professional typography.
+
+Color palette:
+Primary: #0F172A
+Secondary: #2563EB
+Accent: #38BDF8
+Background: #F8FAFC
+
+Typography:
+Headings: Inter or Poppins
+Body: Inter
+
+Create the following pages:
+- Home
+- About
+- Services
+- Global Services
+- Careers
+- Contact
+
+Navbar:
+Sticky navigation with logo and links:
+Home | About | Services | Global Services | Careers | Contact
+CTA button: “Get Free Consultation”
+
+Hero Section:
+Headline:
+“Global Accounting & Outsourcing Solutions for Growing Businesses”
+
+Subtext:
+“We help businesses streamline accounting, bookkeeping, payroll, and taxation processes through reliable outsourcing solutions designed for efficiency and compliance.”
+
+Buttons:
+- Get Started
+- Contact Sales
+
+Background should include abstract financial or business illustrations with subtle animations.
+
+About Section:
+Title: “About QOutsource”
+
+Content:
+“QOutsource Mate Global Pvt Ltd provides professional outsourcing services designed to help businesses scale efficiently. The company focuses on accounting, taxation, payroll processing, and financial management solutions for businesses across different regions.”
+
+Highlights:
+- Global outsourcing services
+- Expert accounting professionals
+- Compliance with regional tax regulations
+- Automation-driven financial workflows
+
+Services Section (card layout with icons):
+
+Accounting Services
+- Financial statement preparation
+- Profit and loss statements
+- Cash flow reports
+- Management accounting
+
+Bookkeeping Services
+- Daily transaction recording
+- Bank reconciliation
+- Cloud bookkeeping (QuickBooks, Tally, Zoho Books)
+- Financial record management
+
+Payroll Management
+- Payroll processing
+- EPF / ESI / TDS compliance
+- Salary reporting
+- Automated payroll systems
+
+Taxation & Compliance
+- GST filing
+- Income tax compliance
+- Tax planning
+- Audit preparation
+
+Global Services Section:
+Show country cards with flags.
+
+India:
+- GST compliance
+- TDS filing
+- Payroll compliance
+- Accounting services
+
+USA:
+- Financial reporting
+- IRS tax compliance
+- Accounts payable and receivable
+- Payroll processing
+
+Australia:
+- BAS reporting
+- ATO tax compliance
+- Accounting and bookkeeping
+- Payroll management
+
+Why Choose Us Section:
+Grid layout with icons.
+
+- Experienced finance professionals
+- Cost-effective outsourcing
+- Secure financial data handling
+- Global tax compliance expertise
+- Automation-driven workflows
+- Dedicated support team
+
+Process Section (timeline style):
+
+Step 1: Consultation
+Step 2: Financial Analysis
+Step 3: Setup & Integration
+Step 4: Ongoing Financial Management
+
+Careers Section:
+Title: “Build Your Career With Us”
+
+Content:
+“QOutsource provides opportunities for entry-level and experienced professionals to work in global outsourcing services within a collaborative and innovative environment.”
+
+Button: Apply Now
+
+Contact Section:
+Create a contact form with fields:
+- Name
+- Email
+- Subject
+- Message
+
+Contact info:
+Email: info@qoutsource.com
+Email: sales@qoutsource.com
+
+Location:
+Ahmedabad, India
+
+Business hours:
+Monday – Friday
+9:00 AM – 7:00 PM
+
+Footer:
+Include company description, quick links, services, contact info, and social media placeholders.
+
+Technical requirements:
+- SEO optimized
+- Fast loading
+- Accessible components
+- Image optimization
+- Sitemap
+- Reusable component architecture
+- Lighthouse score above 95
+- Ready for deployment on Vercel
+
+The final output should be a clean production-grade codebase with a proper folder structure and reusable UI components.

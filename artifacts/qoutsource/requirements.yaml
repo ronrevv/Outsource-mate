@@ -1,0 +1,19 @@
+packages:
+  "framer-motion": "For smooth page transitions, enter animations, and hover effects"
+  "react-helmet-async": "For SEO meta tags and titles across different pages"
+  "lucide-react": "For modern SVG icons across the site"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility for merging tailwind classes safely"
+
+images:
+  - path: "artifacts/qoutsource/public/images/hero-bg.png"
+    description: "Abstract deep navy background with glowing light blue geometric shapes, subtle mesh gradients, and glassmorphism elements, giving a premium enterprise software feel"
+    aspect_ratio: "16:9"
+  - path: "artifacts/qoutsource/public/images/office-team.png"
+    description: "Modern professional corporate office setting, diverse team of finance and accounting professionals collaborating around a clean white desk, bright natural lighting, premium"
+    aspect_ratio: "16:9"
+
+notes:
+  - This is a static marketing site for a global outsourcing company.
+  - No backend API calls are necessary; form submissions are mocked with UI feedback (Toasts).
+  - Designed with a Stripe/Deel-inspired premium enterprise aesthetic.

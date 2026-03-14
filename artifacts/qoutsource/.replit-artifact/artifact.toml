@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "QOutsource Mate Global"
+version = "1.0.0"
+id = "artifacts/qoutsource"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+localPort = 19508
+name = "web"
+paths = ["/"]
+
+[services.development]
+run = "pnpm --filter @workspace/qoutsource run dev"
+
+[services.env]
+PORT = "19508"
+BASE_PATH = "/"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/qoutsource", "run", "build"]
+publicDir = "artifacts/qoutsource/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
